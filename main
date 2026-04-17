@@ -1,4 +1,4 @@
-# Made by Mahela Ranasinghe.
+Made by Team IoT Project2025 for the course "Internet of Things". The code reads temperature data from a BMP280 sensor and publishes it to a HiveMQ Cloud MQTT broker using a secure TLS connection. The device connects to a WiFi network and continuously sends temperature readings every 10 seconds.
 
 from machine import Pin, I2C
 import network
@@ -7,7 +7,6 @@ import time
 import ssl
 #MQTTClient is used to publish data using the MQTT protocol
 from umqtt.robust import MQTTClient
-from bmp280 import BMP280
 
 #network access credentials
 WIFI_SSID = "abcnet"
